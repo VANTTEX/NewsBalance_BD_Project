@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+*.csv
+*.parquet
+*.pkl
+data/spark_model/
+data/clusters/
+data/parquet/
+live_news.csv
+.vscode/
+.idea/

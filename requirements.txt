@@ -1,0 +1,9 @@
+kafka-python
+pyspark
+pandas
+pyarrow
+torch
+streamlit
+plotly
+scikit-learn
+fastparquet
